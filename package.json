@@ -33,31 +33,31 @@
     "test:full": "pnpm run test --run && pnpm run build && pnpm run test:build --run"
   },
   "dependencies": {
-    "@babel/parser": "^7.29.3",
-    "@babel/types": "^7.29.0",
+    "@babel/parser": "^7.29.7",
+    "@babel/types": "^7.29.7",
     "source-map-js": "^1.2.1"
   },
   "devDependencies": {
-    "@types/node": "^25.7.0",
-    "@vitest/coverage-v8": "^4.1.6",
-    "@vitest/ui": "^4.1.6",
+    "@types/node": "^25.9.3",
+    "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/ui": "^4.1.8",
     "ast-types": "^0.16.1",
     "bumpp": "^11.1.0",
     "eslint": "^9.39.4",
     "eslint-config-unjs": "^0.6.2",
-    "giget": "^3.2.0",
+    "giget": "^3.3.0",
     "jiti": "^2.7.0",
     "magicast": "workspace:*",
     "nano-staged": "^1.0.2",
-    "prettier": "^3.8.3",
+    "prettier": "^3.8.4",
     "recast": "^0.23.11",
     "simple-git-hooks": "^2.13.1",
     "source-map": "npm:source-map-js@latest",
-    "taze": "^19.11.0",
-    "tsdown": "^0.22.0",
-    "tsx": "^4.21.0",
+    "taze": "^19.14.1",
+    "tsdown": "^0.22.2",
+    "tsx": "^4.22.4",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.6"
+    "vitest": "^4.1.8"
   },
   "resolutions": {
     "source-map": "npm:source-map-js@latest"
@@ -71,7 +71,7 @@
       "prettier -w"
     ]
   },
-  "packageManager": "pnpm@10.33.4",
+  "packageManager": "pnpm@10.34.3",
   "pnpm": {
     "overrides": {
       "array-includes": "npm:@nolyfill/array-includes@latest",
